@@ -1,0 +1,7 @@
+{
+  "id": "spindle",
+  "displayName": "Spindle",
+  "description": "A little spider robot that wraps a data cube in silk and sometimes tangles one of its own legs.",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spindle-spritesheet.webp"
+}
