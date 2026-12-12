@@ -8,6 +8,8 @@ Spindle is a small spider robot with a built-in spool. While working, it wraps a
 
 <br clear="left">
 
+[Watch the preview video](https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Spindle/preview.mp4)
+
 ## Installation
 
 Download [spindle-spritesheet.webp](spindle-spritesheet.webp) and import it through the pet manager.

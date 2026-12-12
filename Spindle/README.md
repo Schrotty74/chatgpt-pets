@@ -8,6 +8,8 @@ Spindle ist ein kleiner Spinnenroboter mit eingebauter Fadenspule. Beim Arbeiten
 
 <br clear="left">
 
+[Vorschauvideo ansehen](https://raw.githubusercontent.com/Schrotty74/chatgpt-pets/main/Spindle/preview.mp4)
+
 ## Installation
 
 Zum Import über die Pet-Verwaltung [spindle-spritesheet.webp](spindle-spritesheet.webp) herunterladen.
