@@ -8,6 +8,8 @@ Woodi is a friendly, curious otter who plays with a small wooden stick while hel
 
 <br clear="left">
 
+[Watch the preview video](https://schrotty74.github.io/Portfolio/assets/pets/woodi-preview.mp4) · [Download MP4](preview.mp4)
+
 ## License
 
 MIT License. See [LICENSE](../LICENSE).

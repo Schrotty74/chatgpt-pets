@@ -8,6 +8,8 @@ WonderCube is a friendly puzzle cube who visibly solves itself one move at a tim
 
 <br clear="left">
 
+[Watch the preview video](https://schrotty74.github.io/Portfolio/assets/pets/wondercube-preview.mp4) · [Download MP4](preview.mp4)
+
 ## License
 
 MIT License. See [LICENSE](../LICENSE).

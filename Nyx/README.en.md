@@ -8,6 +8,8 @@ Nyx is a small black robot with cyan eyes and bat wings. He accompanies your wor
 
 <br clear="left">
 
+[Watch the preview video](https://schrotty74.github.io/Portfolio/assets/pets/nyx-preview.mp4) · [Download MP4](preview.mp4)
+
 ## Installation
 
 Download the `Nyx` folder, copy it to `~/.codex/pets/nyx`, then select Nyx in Codex.

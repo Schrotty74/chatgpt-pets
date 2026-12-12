@@ -8,6 +8,8 @@ A laid-back beaver rests on its back and plays with a walnut. This v2 pet has ni
 
 <br clear="left">
 
+[Watch the preview video](https://schrotty74.github.io/Portfolio/assets/pets/biber-preview.mp4) · [Download MP4](preview.mp4)
+
 ## Installation
 
 Download [biber-spritesheet.webp](biber-spritesheet.webp) and import it through the pet manager.

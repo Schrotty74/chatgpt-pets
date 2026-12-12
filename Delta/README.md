@@ -6,6 +6,8 @@ Ein freundliches, originales Sci-Fi-Delta-Abzeichen. Delta winkt, schwebt beim V
 
 <br clear="left">
 
+[Vorschauvideo ansehen](https://schrotty74.github.io/Portfolio/assets/pets/delta-preview.mp4) · [MP4 herunterladen](preview.mp4)
+
 ## Installation
 
 Den Ordner `Delta` herunterladen und nach `~/.codex/pets/delta` kopieren. Anschliessend Delta in Codex auswaehlen.

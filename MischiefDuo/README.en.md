@@ -6,6 +6,8 @@ An original retro slapstick cat-and-mouse duo. They chase while moving, work tog
 
 <br clear="left">
 
+[Watch the preview video](https://schrotty74.github.io/Portfolio/assets/pets/mischiefduo-preview.mp4) · [Download MP4](preview.mp4)
+
 ## Installation
 
 Download the `MischiefDuo` folder, copy it to `~/.codex/pets/mischiefduo`, then select Whiskers & Squeak in Codex.

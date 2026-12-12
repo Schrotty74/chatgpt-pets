@@ -8,6 +8,8 @@ Nyx ist ein kleiner schwarzer Roboter mit cyanfarbenen Augen und Fledermausflüg
 
 <br clear="left">
 
+[Vorschauvideo ansehen](https://schrotty74.github.io/Portfolio/assets/pets/nyx-preview.mp4) · [MP4 herunterladen](preview.mp4)
+
 ## Installation
 
 Den Ordner `Nyx` herunterladen und nach `~/.codex/pets/nyx` kopieren. Anschließend Nyx in Codex auswählen.

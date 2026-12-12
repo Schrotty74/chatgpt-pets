@@ -8,6 +8,8 @@ WonderCube ist ein freundlicher Zauberwürfel, der sich während der Arbeit Schr
 
 <br clear="left">
 
+[Vorschauvideo ansehen](https://schrotty74.github.io/Portfolio/assets/pets/wondercube-preview.mp4) · [MP4 herunterladen](preview.mp4)
+
 ## Lizenz
 
 MIT-Lizenz. Siehe [LICENSE](../LICENSE).

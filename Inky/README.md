@@ -6,6 +6,8 @@ Inky spielt mit seinen acht Armen und wechselt seine Farben passend zum Zustand 
 
 <br clear="left">
 
+[Vorschauvideo ansehen](https://schrotty74.github.io/Portfolio/assets/pets/inky-preview.mp4) · [MP4 herunterladen](preview.mp4)
+
 ## Installation
 
 Den Ordner `Inky` herunterladen und nach `~/.codex/pets/inky` kopieren. Anschliessend Inky in Codex auswaehlen.

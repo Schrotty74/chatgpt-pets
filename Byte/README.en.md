@@ -6,6 +6,8 @@ Byte carries bricks, checks plans, and carefully assembles a small tower while w
 
 <br clear="left">
 
+[Watch the preview video](https://schrotty74.github.io/Portfolio/assets/pets/byte-preview.mp4) · [Download MP4](preview.mp4)
+
 ## Installation
 
 Download the `Byte` folder, copy it to `~/.codex/pets/byte`, then select Byte in Codex.

@@ -8,6 +8,8 @@ Woodi ist ein freundlicher, neugieriger Otter, der Codex mit einem kleinen Holzs
 
 <br clear="left">
 
+[Vorschauvideo ansehen](https://schrotty74.github.io/Portfolio/assets/pets/woodi-preview.mp4) · [MP4 herunterladen](preview.mp4)
+
 ## Lizenz
 
 MIT-Lizenz. Siehe [LICENSE](../LICENSE).

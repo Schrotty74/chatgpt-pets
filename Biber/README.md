@@ -8,6 +8,8 @@ Ein gemütlicher Biber liegt auf dem Rücken und spielt mit seiner Walnuss. Das 
 
 <br clear="left">
 
+[Vorschauvideo ansehen](https://schrotty74.github.io/Portfolio/assets/pets/biber-preview.mp4) · [MP4 herunterladen](preview.mp4)
+
 ## Installation
 
 Zum Import über die Pet-Verwaltung [biber-spritesheet.webp](biber-spritesheet.webp) herunterladen.
