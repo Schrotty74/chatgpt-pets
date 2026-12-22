@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+._*
+
+# Secrets & certificates
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.p8
