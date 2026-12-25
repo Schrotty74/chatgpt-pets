@@ -1,6 +1,6 @@
 # Nächste Schritte
 
-Stand: 2026-10-11
+Stand: 2026-12-25
 
 ## Aktueller Status
 
